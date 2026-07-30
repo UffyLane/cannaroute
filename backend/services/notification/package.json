@@ -27,7 +27,7 @@
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.8.0",
     "twilio": "^4.18.0",
-    "typeorm": "^0.3.0"
+    "typeorm": "^0.3.31"
   },
   "devDependencies": {
     "@nestjs/cli": "^10.0.0",
