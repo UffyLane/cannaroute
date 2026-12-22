@@ -94,7 +94,13 @@ export default function ForCustomers() {
               >
                 Join the waitlist →
               </a>
-              <span className="text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>Android app available now</span>
+              <a
+                href="https://github.com/UffyLane/cannaroute/releases/download/v0.1.0/application-b0b3a796-8dc8-41be-8880-1e747000ab24.apk"
+                className="text-xs underline-offset-4 hover:underline"
+                style={{ color: 'rgba(255,255,255,0.6)' }}
+              >
+                Download the Android app →
+              </a>
             </div>
           </div>
 

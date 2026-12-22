@@ -34,8 +34,8 @@ const accounts = [
   {
     role: 'Customer (mobile)',
     email: 'customer@demo.canna-route.com',
-    url: '#',
-    label: 'Android APK →',
+    url: 'https://github.com/UffyLane/cannaroute/releases/download/v0.1.0/application-b0b3a796-8dc8-41be-8880-1e747000ab24.apk',
+    label: 'Download Android app',
     color: 'rgba(255,255,255,0.6)',
     bg: 'rgba(255,255,255,0.03)',
     border: 'rgba(255,255,255,0.08)',
@@ -44,8 +44,8 @@ const accounts = [
   {
     role: 'Driver (mobile)',
     email: 'driver@demo.canna-route.com',
-    url: '#',
-    label: 'Android APK →',
+    url: 'https://github.com/UffyLane/cannaroute/releases/download/v0.1.0/application-75a9682e-8171-48ef-a54c-88c8267bbf63.apk',
+    label: 'Download Android app',
     color: 'rgba(255,255,255,0.6)',
     bg: 'rgba(255,255,255,0.03)',
     border: 'rgba(255,255,255,0.08)',
@@ -128,7 +128,7 @@ export default function TryDemo() {
                 </a>
               ) : (
                 <span className="text-xs font-semibold" style={{ color: 'rgba(255,255,255,0.35)' }}>
-                  Coming to App Store soon
+                  Coming soon
                 </span>
               )}
             </div>
